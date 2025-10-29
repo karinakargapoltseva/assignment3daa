@@ -1,0 +1,45 @@
+{
+  "algorithm": "Kruskal",
+  "graph_id": 1,
+  "mst_edges": [
+    {
+      "u": "A",
+      "v": "D",
+      "w": 5
+    },
+    {
+      "u": "C",
+      "v": "E",
+      "w": 5
+    },
+    {
+      "u": "D",
+      "v": "F",
+      "w": 6
+    },
+    {
+      "u": "A",
+      "v": "B",
+      "w": 7
+    },
+    {
+      "u": "B",
+      "v": "E",
+      "w": 7
+    },
+    {
+      "u": "E",
+      "v": "G",
+      "w": 9
+    }
+  ],
+  "total_cost": 39,
+  "original_vertices": 7,
+  "original_edges": 11,
+  "operation_counts": {
+    "edge_comparisons": 44,
+    "find_operations": 41,
+    "union_operations": 6
+  },
+  "execution_time_ms": 0
+}
